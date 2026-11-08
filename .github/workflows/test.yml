@@ -13,6 +13,8 @@ jobs:
         with: { node-version: '22' }
       - name: 계산 규칙 테스트
         run: node test/logic.test.js
+      - name: 오프라인 파일 검사(최신 · 바깥 자원 없음)
+        run: node tools/check-offline.js
       - name: 화면 연기 테스트
         run: |
           npm install --no-save playwright
